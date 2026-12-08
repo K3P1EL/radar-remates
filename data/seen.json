@@ -146,16 +146,17 @@
     "sunat_2578",
     "sunat_2577",
     "sunat_2576",
-    "sunat_2569"
+    "sunat_2569",
+    "sunat_2616",
+    "sunat_2615",
+    "sunat_2613",
+    "sunat_2612",
+    "sunat_2610",
+    "sunat_2609",
+    "sunat_2608",
+    "sunat_2607"
   ],
   "remaju": [
-    "remaju_iquitos_16112026",
-    "remaju_punchana_16112026",
-    "remaju_sunampe_16112026",
-    "remaju_el_porvenir_15112026",
-    "remaju_comas_15112026",
-    "remaju_san_juan_bautista_15112026",
-    "remaju_la_esperanza_15112026",
     "remaju_junin_15112026",
     "remaju_santa_ana_15112026",
     "remaju_santiago_de_surco_16112026",
@@ -648,7 +649,14 @@
     "remaju_pozuzo_14122026",
     "remaju_villa_rica_14122026",
     "remaju_huasahuasi_13122026",
-    "remaju_santiago_de_surco_14122026"
+    "remaju_santiago_de_surco_14122026",
+    "remaju_san_juan_de_lurigancho_17122026",
+    "remaju_callao_17122026",
+    "remaju_cusco_17122026",
+    "remaju_trujillo_17122026",
+    "remaju_santiago_de_surco_17122026",
+    "remaju_pueblo_libre_17122026",
+    "remaju_cayma_17122026"
   ],
   "pronabi": []
 }
