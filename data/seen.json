@@ -157,10 +157,6 @@
     "sunat_2607"
   ],
   "remaju": [
-    "remaju_junin_15112026",
-    "remaju_santa_ana_15112026",
-    "remaju_santiago_de_surco_16112026",
-    "remaju_socabaya_17112026",
     "remaju_san_juan_de_lurigancho_19112026",
     "remaju_carabayllo_19112026",
     "remaju_callao_19112026",
@@ -656,7 +652,11 @@
     "remaju_trujillo_17122026",
     "remaju_santiago_de_surco_17122026",
     "remaju_pueblo_libre_17122026",
-    "remaju_cayma_17122026"
+    "remaju_cayma_17122026",
+    "remaju_lurin_17122026",
+    "remaju_lima_17122026",
+    "remaju_chiclayo_17122026",
+    "remaju_los_baños_del_inca_17122026"
   ],
   "pronabi": []
 }
