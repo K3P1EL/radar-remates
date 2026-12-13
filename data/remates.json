@@ -1,7 +1,7 @@
 {
-  "last_update": "2026-12-13 07:27",
-  "total": 211,
-  "nuevos": 37,
+  "last_update": "2026-12-13 23:02",
+  "total": 212,
+  "nuevos": 23,
   "remates": [
     {
       "id": "remaju_san_luis_de_shuaro_11122026",
@@ -3794,6 +3794,24 @@
       "fecha": "22/12/2026",
       "hora": "",
       "dependencia": "LOS OLIVOS",
+      "expediente": "",
+      "deudor": "",
+      "convocatoria": "",
+      "imagen": "",
+      "pdf": "",
+      "url": "https://remaju.pj.gob.pe/remaju/"
+    },
+    {
+      "id": "remaju_la_molina_23122026",
+      "fuente": "REMAJU",
+      "titulo": "REMATE SIMPLE - LA MOLINA",
+      "categoria": "inmuebles",
+      "precio_tasacion": 0,
+      "precio_base": 0,
+      "descuento_pct": 0,
+      "fecha": "23/12/2026",
+      "hora": "",
+      "dependencia": "LA MOLINA",
       "expediente": "",
       "deudor": "",
       "convocatoria": "",
