@@ -154,21 +154,12 @@
     "sunat_2610",
     "sunat_2609",
     "sunat_2608",
-    "sunat_2607"
+    "sunat_2607",
+    "sunat_2635",
+    "sunat_2634",
+    "sunat_2632"
   ],
   "remaju": [
-    "remaju_callao_26112026",
-    "remaju_independencia_26112026",
-    "remaju_chiclayo_26112026",
-    "remaju_salaverry_26112026",
-    "remaju_jose_leonardo_ortiz_26112026",
-    "remaju_chimbote_27112026",
-    "remaju_breña_27112026",
-    "remaju_satipo_27112026",
-    "remaju_ilave_27112026",
-    "remaju_arequipa_27112026",
-    "remaju_chiclayo_27112026",
-    "remaju_san_borja_27112026",
     "remaju_tacna_27112026",
     "remaju_monsefu_27112026",
     "remaju_punchana_27112026",
@@ -656,7 +647,19 @@
     "remaju_lima_25122026",
     "remaju_la_esperanza_25122026",
     "remaju_santa_25122026",
-    "remaju_comas_25122026"
+    "remaju_comas_25122026",
+    "remaju_san_clemente_26122026",
+    "remaju_tupac_amaru_inca_26122026",
+    "remaju_ica_26122026",
+    "remaju_cerro_colorado_26122026",
+    "remaju_san_isidro_26122026",
+    "remaju_san_sebastian_26122026",
+    "remaju_ancahuasi_26122026",
+    "remaju_samuel_pastor_26122026",
+    "remaju_coronel_gregorio_albarracin_lanchipa_26122026",
+    "remaju_cayma_26122026",
+    "remaju_chincha_alta_26122026",
+    "remaju_la_tinguiña_26122026"
   ],
   "pronabi": []
 }
