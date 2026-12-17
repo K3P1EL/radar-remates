@@ -160,11 +160,6 @@
     "sunat_2632"
   ],
   "remaju": [
-    "remaju_san_isidro_28112026",
-    "remaju_sullana_28112026",
-    "remaju_palpa_28112026",
-    "remaju_pillco_marca_28112026",
-    "remaju_chorrillos_28112026",
     "remaju_santiago_28112026",
     "remaju_san_juan_de_lurigancho_28112026",
     "remaju_villa_el_salvador_28112026",
@@ -659,7 +654,12 @@
     "remaju_chepen_27122026",
     "remaju_ate_27122026",
     "remaju_iquitos_27122026",
-    "remaju_chimbote_27122026"
+    "remaju_chimbote_27122026",
+    "remaju_pisco_27122026",
+    "remaju_san_luis_de_shuaro_27122026",
+    "remaju_callao_27122026",
+    "remaju_campoverde_27122026",
+    "remaju_ocucaje_27122026"
   ],
   "pronabi": []
 }
