@@ -160,19 +160,6 @@
     "sunat_2632"
   ],
   "remaju": [
-    "remaju_san_sebastian_29112026",
-    "remaju_chiclayo_29112026",
-    "remaju_mazan_29112026",
-    "remaju_santiago_29112026",
-    "remaju_paca_29112026",
-    "remaju_el_mantaro_29112026",
-    "remaju_villa_maria_del_triunfo_29112026",
-    "remaju_manantay_29112026",
-    "remaju_pajarillo_29112026",
-    "remaju_yurimaguas_29112026",
-    "remaju_cieneguilla_29112026",
-    "remaju_san_juan_bautista_30112026",
-    "remaju_punchana_30112026",
     "remaju_belen_30112026",
     "remaju_sunampe_30112026",
     "remaju_chincha_alta_30112026",
@@ -659,7 +646,20 @@
     "remaju_satipo_27122026",
     "remaju_monsefu_27122026",
     "remaju_punchana_27122026",
-    "remaju_salaverry_27122026"
+    "remaju_salaverry_27122026",
+    "remaju_puquina_28122026",
+    "remaju_pimentel_28122026",
+    "remaju_la_molina_28122026",
+    "remaju_simon_bolivar_28122026",
+    "remaju_huayllay_28122026",
+    "remaju_alto_selva_alegre_28122026",
+    "remaju_mariscal_caceres_28122026",
+    "remaju_mollepata_27122026",
+    "remaju_ferreñafe_27122026",
+    "remaju_calleria_27122026",
+    "remaju_manantay_27122026",
+    "remaju_independencia_27122026",
+    "remaju_huasahuasi_27122026"
   ],
   "pronabi": []
 }
