@@ -160,14 +160,6 @@
     "sunat_2632"
   ],
   "remaju": [
-    "remaju_puente_piedra_04122026",
-    "remaju_pampacolca_04122026",
-    "remaju_ventanilla_04122026",
-    "remaju_pachacamac_04122026",
-    "remaju_cocachacra_04122026",
-    "remaju_la_esperanza_04122026",
-    "remaju_alto_selva_alegre_04122026",
-    "remaju_pimentel_04122026",
     "remaju_la_molina_04122026",
     "remaju_satipo_04122026",
     "remaju_carabayllo_04122026",
@@ -659,7 +651,15 @@
     "remaju_sabandia_31122026",
     "remaju_rosario_31122026",
     "remaju_lurin_31122026",
-    "remaju_trujillo_31122026"
+    "remaju_trujillo_31122026",
+    "remaju_coronel_gregorio_albarracin_lanchipa_01012027",
+    "remaju_moquegua_01012027",
+    "remaju_trujillo_01012027",
+    "remaju_lima_01012027",
+    "remaju_comas_01012027",
+    "remaju_chorrillos_01012027",
+    "remaju_manantay_01012027",
+    "remaju_pimentel_01012027"
   ],
   "pronabi": []
 }
