@@ -160,9 +160,6 @@
     "sunat_2632"
   ],
   "remaju": [
-    "remaju_la_molina_04122026",
-    "remaju_satipo_04122026",
-    "remaju_carabayllo_04122026",
     "remaju_raymondi_04122026",
     "remaju_cerro_colorado_04122026",
     "remaju_san_martin_de_porres_04122026",
@@ -659,7 +656,10 @@
     "remaju_comas_01012027",
     "remaju_chorrillos_01012027",
     "remaju_manantay_01012027",
-    "remaju_pimentel_01012027"
+    "remaju_pimentel_01012027",
+    "remaju_humay_01012027",
+    "remaju_paita_01012027",
+    "remaju_villa_maria_del_triunfo_01012027"
   ],
   "pronabi": []
 }
