@@ -160,10 +160,6 @@
     "sunat_2632"
   ],
   "remaju": [
-    "remaju_cerro_colorado_04122026",
-    "remaju_san_martin_de_porres_04122026",
-    "remaju_pacanga_04122026",
-    "remaju_carmen_de_la_legua_reynoso_04122026",
     "remaju_guadalupe_04122026",
     "remaju_ate_04122026",
     "remaju_ancon_05122026",
@@ -659,7 +655,11 @@
     "remaju_humay_01012027",
     "remaju_paita_01012027",
     "remaju_villa_maria_del_triunfo_01012027",
-    "remaju_ancon_01012027"
+    "remaju_ancon_01012027",
+    "remaju_trujillo_02012027",
+    "remaju_los_baños_del_inca_02012027",
+    "remaju_chiclayo_02012027",
+    "remaju_barranca_02012027"
   ],
   "pronabi": []
 }
