@@ -1,8 +1,26 @@
 {
-  "last_update": "2026-12-22 23:12",
-  "total": 212,
-  "nuevos": 3,
+  "last_update": "2026-12-23 03:23",
+  "total": 213,
+  "nuevos": 1,
   "remates": [
+    {
+      "id": "remaju_ancon_01012027",
+      "fuente": "REMAJU",
+      "titulo": "REMATE SIMPLE - ANCON",
+      "categoria": "inmuebles",
+      "precio_tasacion": 0,
+      "precio_base": 0,
+      "descuento_pct": 0,
+      "fecha": "01/01/2027",
+      "hora": "",
+      "dependencia": "ANCON",
+      "expediente": "",
+      "deudor": "",
+      "convocatoria": "",
+      "imagen": "",
+      "pdf": "",
+      "url": "https://remaju.pj.gob.pe/remaju/"
+    },
     {
       "id": "remaju_humay_01012027",
       "fuente": "REMAJU",
