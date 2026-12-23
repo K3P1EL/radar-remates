@@ -160,8 +160,6 @@
     "sunat_2632"
   ],
   "remaju": [
-    "remaju_guadalupe_04122026",
-    "remaju_ate_04122026",
     "remaju_ancon_05122026",
     "remaju_chiclayo_05122026",
     "remaju_mollebaya_05122026",
@@ -659,7 +657,9 @@
     "remaju_trujillo_02012027",
     "remaju_los_baños_del_inca_02012027",
     "remaju_chiclayo_02012027",
-    "remaju_barranca_02012027"
+    "remaju_barranca_02012027",
+    "remaju_san_jose_de_sisa_02012027",
+    "remaju_callao_02012027"
   ],
   "pronabi": []
 }
