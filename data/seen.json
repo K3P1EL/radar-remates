@@ -160,9 +160,6 @@
     "sunat_2632"
   ],
   "remaju": [
-    "remaju_corrales_05122026",
-    "remaju_rimac_05122026",
-    "remaju_comas_05122026",
     "remaju_socabaya_05122026",
     "remaju_huaynacotas_05122026",
     "remaju_alto_selva_alegre_05122026",
@@ -659,7 +656,10 @@
     "remaju_huanchaco_03012027",
     "remaju_cerro_colorado_03012027",
     "remaju_belen_03012027",
-    "remaju_moche_03012027"
+    "remaju_moche_03012027",
+    "remaju_san_juan_bautista_03012027",
+    "remaju_iquitos_03012027",
+    "remaju_punchana_03012027"
   ],
   "pronabi": []
 }
