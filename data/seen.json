@@ -160,13 +160,6 @@
     "sunat_2632"
   ],
   "remaju": [
-    "remaju_calleria_06122026",
-    "remaju_jose_leonardo_ortiz_06122026",
-    "remaju_huanuco_06122026",
-    "remaju_eten_06122026",
-    "remaju_tacna_06122026",
-    "remaju_san_juan_bautista_06122026",
-    "remaju_la_esperanza_06122026",
     "remaju_pachacutec_06122026",
     "remaju_paucarpata_06122026",
     "remaju_marcara_06122026",
@@ -659,7 +652,14 @@
     "remaju_alto_trujillo_04012027",
     "remaju_iquitos_04012027",
     "remaju_san_juan_bautista_04012027",
-    "remaju_paracas_06012027"
+    "remaju_paracas_06012027",
+    "remaju_san_clemente_07012027",
+    "remaju_san_luis_07012027",
+    "remaju_ilo_07012027",
+    "remaju_characato_07012027",
+    "remaju_paucarpata_07012027",
+    "remaju_chiclayo_07012027",
+    "remaju_arequipa_07012027"
   ],
   "pronabi": []
 }
