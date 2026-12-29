@@ -160,13 +160,6 @@
     "sunat_2632"
   ],
   "remaju": [
-    "remaju_trujillo_06122026",
-    "remaju_alto_selva_alegre_06122026",
-    "remaju_lima_06122026",
-    "remaju_chimbote_06122026",
-    "remaju_las_piedras_06122026",
-    "remaju_moyobamba_06122026",
-    "remaju_pacanga_06122026",
     "remaju_san_pedro_de_chaulan_06122026",
     "remaju_casma_06122026",
     "remaju_viru_06122026",
@@ -659,7 +652,14 @@
     "remaju_aguas_verdes_07012027",
     "remaju_jesus_maria_07012027",
     "remaju_chincha_baja_07012027",
-    "remaju_cerro_colorado_07012027"
+    "remaju_cerro_colorado_07012027",
+    "remaju_amarilis_08012027",
+    "remaju_tarapoto_08012027",
+    "remaju_aplao_08012027",
+    "remaju_lambayeque_08012027",
+    "remaju_lurin_08012027",
+    "remaju_requena_08012027",
+    "remaju_sullana_08012027"
   ],
   "pronabi": []
 }
