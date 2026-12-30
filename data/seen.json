@@ -160,13 +160,6 @@
     "sunat_2632"
   ],
   "remaju": [
-    "remaju_asia_07122026",
-    "remaju_lima_07122026",
-    "remaju_la_esperanza_07122026",
-    "remaju_victor_larco_herrera_07122026",
-    "remaju_comas_07122026",
-    "remaju_la_victoria_07122026",
-    "remaju_santa_07122026",
     "remaju_la_molina_07122026",
     "remaju_villa_maria_del_triunfo_07122026",
     "remaju_carabayllo_07122026",
@@ -659,7 +652,14 @@
     "remaju_santa_anita_08012027",
     "remaju_pimentel_08012027",
     "remaju_san_juan_bautista_08012027",
-    "remaju_pacanga_08012027"
+    "remaju_pacanga_08012027",
+    "remaju_carmen_de_la_legua_reynoso_08012027",
+    "remaju_guadalupe_08012027",
+    "remaju_puente_piedra_08012027",
+    "remaju_ventanilla_08012027",
+    "remaju_pachacamac_08012027",
+    "remaju_cocachacra_08012027",
+    "remaju_carabayllo_08012027"
   ],
   "pronabi": []
 }
