@@ -160,11 +160,6 @@
     "sunat_2632"
   ],
   "remaju": [
-    "remaju_carabayllo_07122026",
-    "remaju_chao_07122026",
-    "remaju_coishco_07122026",
-    "remaju_ate_07122026",
-    "remaju_los_olivos_07122026",
     "remaju_villa_el_salvador_07122026",
     "remaju_pozuzo_07122026",
     "remaju_breña_08122026",
@@ -659,7 +654,12 @@
     "remaju_cocachacra_08012027",
     "remaju_carabayllo_08012027",
     "remaju_santa_rita_de_siguas_09012027",
-    "remaju_yura_09012027"
+    "remaju_yura_09012027",
+    "remaju_san_isidro_09012027",
+    "remaju_rio_negro_09012027",
+    "remaju_moquegua_09012027",
+    "remaju_lurin_09012027",
+    "remaju_tarapoto_09012027"
   ],
   "pronabi": []
 }
